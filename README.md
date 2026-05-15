@@ -52,14 +52,14 @@ I'm currently learning programming and building projects to improve my skills st
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github.com/codinglearner-bit/firstcoe-bit/commit/0798d70f484b544da5e74a7bb854b9dd326fcde1
 
 ---
 
 ## 🌐 Connect With Me
 
-- GitHub: https://github.com/yourusername
-- Email: yourname@email.com
+- GitHub: https://github.com/codinglearner-bit
+- Email: parazentic7872@gmail.com
 
 ---
 
